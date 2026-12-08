@@ -4,15 +4,17 @@
 
 ## Reflection<br>
 
-Throughout this course, I developed a stronger understanding of how artificial intelligence and machine learning techniques can be applied to business and technology problems.<br>
+### What I Learned Across All Modules<br>
 
-Across the different projects, I gained hands-on experience with machine learning concepts including classification, Support Vector Machines, Decision Trees, dimensionality reduction, Artificial Neural Networks, and Natural Language Processing.<br>
+Throughout this course, I developed a stronger understanding of how artificial intelligence and machine learning techniques can be applied to business and technology problems. Across the different modules, I gained hands-on experience with classification, Support Vector Machines, Decision Trees, dimensionality reduction, Artificial Neural Networks, and Natural Language Processing. Working with these different techniques helped me understand that the appropriate machine learning approach depends on the type of data, the problem being solved, and the expected outcome.<br>
 
-I developed practical skills in data preprocessing, preparing training and testing datasets, model development, model evaluation, performance visualization, and interpreting machine learning results.<br>
+### Skills I Developed<br>
 
-Working with different models also helped me understand that the appropriate machine learning approach depends on the type of data, the problem being solved, and the expected outcome.<br>
+Throughout the projects, I developed practical skills in data preprocessing, preparing training and testing datasets, model development, model tuning, performance evaluation, and data visualization. I also gained experience interpreting model results using different evaluation metrics and troubleshooting problems that occurred while developing and testing machine learning models. Working in Python and Google Colab gave me additional hands-on experience implementing these concepts instead of only learning them theoretically.<br>
 
-These projects prepared me for real-world machine learning tasks by giving me experience working through the complete process of preparing data, building models, evaluating their performance, troubleshooting problems, and communicating the results clearly.<br>
+### How These Projects Prepare Me for Real-World Machine Learning Tasks<br>
+
+These projects prepared me for real-world machine learning tasks by giving me experience with the complete process of preparing data, selecting and building models, evaluating their performance, troubleshooting problems, and communicating results clearly. In a professional environment, these skills can be applied to analyzing operational data, identifying patterns, supporting better decision-making, automating repetitive processes, and developing AI-based solutions to improve efficiency. The projects also helped me understand the importance of selecting the right approach based on the specific business or technology problem being addressed.<br>
 
 ## AI Statement<br>
 
